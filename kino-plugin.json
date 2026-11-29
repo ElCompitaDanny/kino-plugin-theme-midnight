@@ -1,7 +1,7 @@
 {
   "id": "theme-midnight",
   "name": "Midnight",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -248,14 +248,6 @@
           }
         },
         "focus": {
-          "fill": {
-            "type": "gradient",
-            "colors": [
-              "#1E2747",
-              "#121830"
-            ],
-            "angle": 180
-          },
           "stroke": {
             "width": 1.5,
             "gradient": {
@@ -354,6 +346,24 @@
               "alpha": 0.32
             }
           },
+          "focus": {
+            "stroke": {
+              "width": 1.5,
+              "gradient": {
+                "type": "gradient",
+                "colors": [
+                  "#F9F9F9",
+                  "#8CC8FF"
+                ],
+                "angle": 135
+              }
+            },
+            "glow": {
+              "color": "#5AB2FF",
+              "radius": 14,
+              "alpha": 0.32
+            }
+          },
           "hero": {
             "stroke": {
               "width": 1,
@@ -383,32 +393,6 @@
               "color": "#4DA3FF",
               "radius": 20,
               "alpha": 0.42
-            }
-          },
-          "focus": {
-            "fill": {
-              "type": "gradient",
-              "colors": [
-                "#1E2747",
-                "#121830"
-              ],
-              "angle": 180
-            },
-            "stroke": {
-              "width": 1.5,
-              "gradient": {
-                "type": "gradient",
-                "colors": [
-                  "#F9F9F9",
-                  "#8CC8FF"
-                ],
-                "angle": 135
-              }
-            },
-            "glow": {
-              "color": "#5AB2FF",
-              "radius": 14,
-              "alpha": 0.32
             }
           }
         }
