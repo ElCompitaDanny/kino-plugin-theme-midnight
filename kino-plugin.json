@@ -1,11 +1,11 @@
 {
   "id": "theme-midnight",
   "name": "Midnight",
-  "version": "1.6.4",
+  "version": "1.6.5",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Midnight: tema azul profundo rediseñado e inspirado en Disney+ (fondo azul cobalto nocturno, barra flotante de alto contraste, tarjetas con borde luminoso blanco-hielo, botones en azul Disney+ y logotipo caligráfico kino+ con arco estelar). No oficial. / Midnight: redesigned deep-blue theme inspired by Disney+ (midnight cobalt gradient, high-contrast floating dock, ice-white focus rim borders, Disney+ blue action buttons and calligraphic kino+ shooting-star wordmark). Unofficial.",
+  "description": "Midnight: tema azul cobalto nocturno inspirado en Disney+ con acentos en azul eléctrico, bordes blanco-hielo y logotipo kino+. No oficial. / Midnight: deep cobalt theme inspired by Disney+ with electric blue accents, ice-white rims and kino+ wordmark. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
