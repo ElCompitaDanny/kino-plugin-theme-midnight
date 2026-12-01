@@ -1,11 +1,11 @@
 {
   "id": "theme-midnight",
   "name": "Midnight",
-  "version": "1.6.1",
+  "version": "1.6.3",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Midnight: tema azul profundo inspirado en Disney+ (fondo azul cobalto nocturno, barra flotante de alto contraste, tarjetas con borde blanco-hielo, botones en azul Disney+ y logotipo caligráfico kino+ con arco estelar). No oficial. / Midnight: deep-blue theme inspired by Disney+ (midnight cobalt gradient, high-contrast floating dock, ice-white focus rim borders, Disney+ blue buttons and calligraphic kino+ shooting-star wordmark). Unofficial.",
+  "description": "Midnight: tema azul profundo rediseñado e inspirado en Disney+ (fondo azul cobalto nocturno, barra flotante de alto contraste, tarjetas con borde luminoso blanco-hielo, botones en azul Disney+ y logotipo caligráfico kino+ con arco estelar). No oficial. / Midnight: redesigned deep-blue theme inspired by Disney+ (midnight cobalt gradient, high-contrast floating dock, ice-white focus rim borders, Disney+ blue action buttons and calligraphic kino+ shooting-star wordmark). Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -131,11 +131,6 @@
               ],
               "angle": 135
             }
-          },
-          "glow": {
-            "color": "#0063E5",
-            "radius": 12,
-            "alpha": 0.35
           }
         },
         "buttonGhost": {
@@ -175,69 +170,6 @@
               "colors": [
                 "#556BA8",
                 "#243159"
-              ],
-              "angle": 135
-            }
-          }
-        },
-        "chip": {
-          "fill": {
-            "type": "gradient",
-            "colors": [
-              "#192342",
-              "#0F162E"
-            ],
-            "angle": 180
-          },
-          "stroke": {
-            "width": 1,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#495E99",
-                "#222E52"
-              ],
-              "angle": 135
-            }
-          }
-        },
-        "chipActive": {
-          "fill": {
-            "type": "gradient",
-            "colors": [
-              "#0483EE",
-              "#0063E5"
-            ],
-            "angle": 180
-          },
-          "stroke": {
-            "width": 1.5,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#BCE0FF",
-                "#38B6FF"
-              ],
-              "angle": 135
-            }
-          }
-        },
-        "input": {
-          "fill": {
-            "type": "gradient",
-            "colors": [
-              "#121A36",
-              "#0A1024"
-            ],
-            "angle": 180
-          },
-          "stroke": {
-            "width": 1,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#455B96",
-                "#1F2B4D"
               ],
               "angle": 135
             }
@@ -291,25 +223,6 @@
           }
         },
         "card": {
-          "fill": {
-            "type": "gradient",
-            "colors": [
-              "#131C38",
-              "#0B1024"
-            ],
-            "angle": 180
-          },
-          "stroke": {
-            "width": 1,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#354678",
-                "#162040"
-              ],
-              "angle": 135
-            }
-          },
           "glow": {
             "color": "#02040A",
             "radius": 10,
@@ -363,32 +276,6 @@
               ],
               "angle": 135
             }
-          },
-          "glow": {
-            "color": "#0063E5",
-            "radius": 18,
-            "alpha": 0.28
-          }
-        },
-        "dialog": {
-          "fill": {
-            "type": "gradient",
-            "colors": [
-              "#121B38",
-              "#080D1F"
-            ],
-            "angle": 180
-          },
-          "stroke": {
-            "width": 1.25,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#5875BA",
-                "#1D2A4F"
-              ],
-              "angle": 135
-            }
           }
         },
         "progress": {
@@ -402,12 +289,20 @@
           }
         }
       },
+      "tv": {
+        "layout": {
+          "hero": "framed",
+          "rail": "floating"
+        },
+        "shape": {
+          "heroRadius": 14,
+          "railItemRadius": 10
+        }
+      },
       "phone": {
         "shape": {
           "cardRadius": 10,
-          "buttonRadius": 8,
-          "heroRadius": 16,
-          "railItemRadius": 12
+          "buttonRadius": 8
         }
       },
       "logo": {
@@ -418,40 +313,32 @@
           ],
           "paths": [
             {
-              "d": "M 16 35 C 68 3, 162 1, 218 33 C 162 10, 70 11, 16 35 Z",
+              "d": "M 14 35 Q 114 -4 220 33 Q 114 7 14 35 Z",
               "fill": "#38B6FF"
             },
             {
-              "d": "M 64 15 C 110 4, 158 6, 198 24 C 156 10, 110 8, 64 15 Z",
+              "d": "M 58 17 Q 124 0 196 24 Q 124 6 58 17 Z",
               "fill": "#BCE0FF"
             },
             {
-              "d": "M 23 23 C 27 21, 33 22, 34 27 L 31 71 C 31 73, 27 74, 24 72 L 25 29 C 22 30, 19 32, 17 34 C 16 30, 19 25, 23 23 Z M 56 39 C 59 41, 59 45, 55 48 L 41 55 L 57 68 C 60 70, 58 74, 53 73 C 48 72, 40 64, 33 56 C 39 49, 48 41, 56 39 Z",
+              "d": "M 17 33 Q 21 23 33 23 L 31 72 L 23 72 L 25 29 Q 20 30 17 33 Z M 56 39 Q 59 43 54 48 L 41 55 L 58 70 Q 56 74 51 72 L 33 56 Q 43 44 56 39 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 69 42 C 72 40, 77 41, 77 45 L 75 71 C 75 73, 70 74, 68 71 Z",
+              "d": "M 69 42 Q 73 40 77 42 L 75 72 L 68 72 Z M 73 23 L 75.5 29.5 L 82 32 L 75.5 34.5 L 73 41 L 70.5 34.5 L 64 32 L 70.5 29.5 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 73 23 L 75.5 29.5 L 82 32 L 75.5 34.5 L 73 41 L 70.5 34.5 L 64 32 L 70.5 29.5 Z",
-              "fill": "#7CC8FF"
-            },
-            {
-              "d": "M 90 42 C 93 41, 97 42, 97 45 L 97 47 C 102 41, 110 39, 117 41 C 125 43, 128 50, 127 60 L 126 71 C 125 73, 120 74, 118 71 L 119 59 C 119 52, 116 48, 110 48 C 103 48, 98 53, 97 60 L 96 71 C 95 73, 90 74, 88 71 Z",
+              "d": "M 89 42 Q 93 41 97 42 L 97 46 Q 104 40 114 40 Q 127 41 127 56 L 126 72 L 118 72 L 119 57 Q 119 48 109 48 Q 99 48 97 58 L 96 72 L 88 72 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 157 40 C 170 40, 178 49, 176 60 C 174 70, 163 75, 151 74 C 139 73, 133 64, 136 53 C 138 44, 147 40, 157 40 Z M 155 48 C 149 48, 144 52, 144 58 C 143 64, 147 67, 153 67 C 160 67, 166 63, 167 57 C 168 51, 162 48, 155 48 Z",
+              "d": "M 156 40 Q 175 40 175 57 Q 175 74 155 74 Q 136 74 136 57 Q 136 40 156 40 Z M 155 48 Q 145 48 145 57 Q 145 66 155 66 Q 166 66 166 57 Q 166 48 155 48 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 206 34 C 209 34, 211 35, 211 38 L 210 49 L 222 48 C 225 48, 226 50, 226 53 C 226 56, 225 58, 222 58 L 210 57 L 211 68 C 211 71, 209 72, 206 72 C 203 72, 201 71, 201 68 L 202 57 L 190 58 C 187 58, 186 56, 186 53 C 186 50, 187 48, 190 48 L 202 49 L 201 38 C 201 35, 203 34, 206 34 Z",
+              "d": "M 206 34 Q 209 34 211 36 L 210 49 L 223 48 Q 225 50 225 53 Q 225 56 223 58 L 210 57 L 211 70 Q 209 72 206 72 Q 203 72 201 70 L 202 57 L 189 58 Q 187 56 187 53 Q 187 50 189 48 L 202 49 L 201 36 Q 203 34 206 34 Z",
               "fill": "#38B6FF"
-            },
-            {
-              "d": "M 206 46 L 208 51 L 213 53 L 208 55 L 206 60 L 204 55 L 199 53 L 204 51 Z",
-              "fill": "#FFFFFF"
             }
           ]
         },
@@ -462,15 +349,15 @@
           ],
           "paths": [
             {
-              "d": "M 6 24 C 22 4, 44 4, 58 22 C 43 10, 22 10, 6 24 Z",
+              "d": "M 6 24 Q 32 2 58 22 Q 32 9 6 24 Z",
               "fill": "#38B6FF"
             },
             {
-              "d": "M 18 12 C 28 5, 39 5, 49 14 C 39 8, 28 8, 18 12 Z",
+              "d": "M 18 13 Q 32 5 48 14 Q 32 8 18 13 Z",
               "fill": "#BCE0FF"
             },
             {
-              "d": "M 32 22 C 34.5 22, 36 23, 36 25.5 L 35.5 34.5 L 44.5 34 C 47 34, 48 35.5, 48 38 C 48 40.5, 47 42, 44.5 42 L 35.5 41.5 L 36 50.5 C 36 53, 34.5 54, 32 54 C 29.5 54, 28 53, 28 50.5 L 28.5 41.5 L 19.5 42 C 17 42, 16 40.5, 16 38 C 16 35.5, 17 34, 19.5 34 L 28.5 34.5 L 28 25.5 C 28 23, 29.5 22, 32 22 Z",
+              "d": "M 32 22 Q 35 22 36 24 L 35.5 34.5 L 46 34 Q 48 36 48 38 Q 48 40 46 42 L 35.5 41.5 L 36 52 Q 35 54 32 54 Q 29 54 28 52 L 28.5 41.5 L 18 42 Q 16 40 16 38 Q 16 36 18 34 L 28.5 34.5 L 28 24 Q 29 22 32 22 Z",
               "fill": "textPrimary"
             },
             {
