@@ -1,11 +1,11 @@
 {
   "id": "theme-midnight",
   "name": "Midnight",
-  "version": "1.6.7",
+  "version": "1.7.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Midnight: tema azul cobalto nocturno inspirado en Disney+ con acentos en azul eléctrico, bordes blanco-hielo y logotipo kino+. No oficial. / Midnight: deep cobalt theme inspired by Disney+ with electric blue accents, ice-white rims and kino+ wordmark. Unofficial.",
+  "description": "Midnight: tema azul cobalto nocturno inspirado en Disney+ clásico con acentos en azul eléctrico (#0063E5), bordes blanco-hielo y logotipo kino+. No oficial. / Midnight: deep cobalt theme inspired by classic Disney+ with electric blue accents, ice-white rims and kino+ wordmark. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -35,7 +35,7 @@
         "success": "#38C172",
         "warning": "#F5C518",
         "error": "#E5484D",
-        "favorite": "#00A8E8"
+        "favorite": "#38B6FF"
       },
       "background": {
         "type": "gradient",
@@ -86,6 +86,14 @@
       "experience": "full",
       "pluginColors": "respect",
       "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#0063E5",
+            "#0052CC",
+            "#026AA7",
+            "#1967D2"
+          ]
+        },
         "shape.cardRadius": {
           "min": 4,
           "max": 16
@@ -115,14 +123,7 @@
           },
           "stroke": {
             "width": 1.5,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#7CC4FF",
-                "#0483EE"
-              ],
-              "angle": 135
-            }
+            "color": "#7CC4FF"
           }
         },
         "buttonGhost": {
@@ -136,14 +137,7 @@
           },
           "stroke": {
             "width": 1,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#5A648A",
-                "#2D3552"
-              ],
-              "angle": 135
-            }
+            "color": "#5A648A"
           }
         },
         "iconButton": {
@@ -157,14 +151,7 @@
           },
           "stroke": {
             "width": 1,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#5A648A",
-                "#2D3552"
-              ],
-              "angle": 135
-            }
+            "color": "#5A648A"
           }
         },
         "navActive": {
@@ -178,19 +165,12 @@
           },
           "stroke": {
             "width": 1.5,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#F9F9F9",
-                "#8CC8FF"
-              ],
-              "angle": 135
-            }
+            "color": "#8CC8FF"
           },
           "glow": {
             "color": "#5AB2FF",
             "radius": 14,
-            "alpha": 0.32
+            "alpha": 0.34
           }
         },
         "rail": {
@@ -204,14 +184,7 @@
           },
           "stroke": {
             "width": 1,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#3B4670",
-                "#18203D"
-              ],
-              "angle": 135
-            }
+            "color": "#3B4670"
           }
         },
         "card": {
@@ -224,14 +197,7 @@
         "cardFocus": {
           "stroke": {
             "width": 2.5,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#FFFFFF",
-                "#BCE0FF"
-              ],
-              "angle": 135
-            }
+            "color": "#FFFFFF"
           },
           "glow": {
             "color": "#4DA3FF",
@@ -242,32 +208,18 @@
         "focus": {
           "stroke": {
             "width": 1.5,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#F9F9F9",
-                "#8CC8FF"
-              ],
-              "angle": 135
-            }
+            "color": "#BCE0FF"
           },
           "glow": {
             "color": "#5AB2FF",
             "radius": 14,
-            "alpha": 0.32
+            "alpha": 0.34
           }
         },
         "hero": {
           "stroke": {
-            "width": 1,
-            "gradient": {
-              "type": "gradient",
-              "colors": [
-                "#4D68A8",
-                "#141C38"
-              ],
-              "angle": 135
-            }
+            "width": 1.5,
+            "color": "#4D68A8"
           }
         },
         "progress": {
@@ -291,6 +243,34 @@
           "railItemRadius": 8
         },
         "surfaces": {
+          "button": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#0483EE",
+                "#0063E5"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#7CC4FF"
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#252B42",
+                "#161B2E"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#5A648A"
+            }
+          },
           "rail": {
             "fill": {
               "type": "gradient",
@@ -302,14 +282,7 @@
             },
             "stroke": {
               "width": 1,
-              "gradient": {
-                "type": "gradient",
-                "colors": [
-                  "#3B4670",
-                  "#18203D"
-                ],
-                "angle": 135
-              }
+              "color": "#3B4670"
             }
           },
           "navActive": {
@@ -323,63 +296,35 @@
             },
             "stroke": {
               "width": 1.5,
-              "gradient": {
-                "type": "gradient",
-                "colors": [
-                  "#F9F9F9",
-                  "#8CC8FF"
-                ],
-                "angle": 135
-              }
+              "color": "#8CC8FF"
             },
             "glow": {
               "color": "#5AB2FF",
               "radius": 14,
-              "alpha": 0.32
+              "alpha": 0.34
             }
           },
           "focus": {
             "stroke": {
               "width": 1.5,
-              "gradient": {
-                "type": "gradient",
-                "colors": [
-                  "#F9F9F9",
-                  "#8CC8FF"
-                ],
-                "angle": 135
-              }
+              "color": "#BCE0FF"
             },
             "glow": {
               "color": "#5AB2FF",
               "radius": 14,
-              "alpha": 0.32
+              "alpha": 0.34
             }
           },
           "hero": {
             "stroke": {
-              "width": 1,
-              "gradient": {
-                "type": "gradient",
-                "colors": [
-                  "#4D68A8",
-                  "#141C38"
-                ],
-                "angle": 135
-              }
+              "width": 1.5,
+              "color": "#4D68A8"
             }
           },
           "cardFocus": {
             "stroke": {
               "width": 2.5,
-              "gradient": {
-                "type": "gradient",
-                "colors": [
-                  "#FFFFFF",
-                  "#BCE0FF"
-                ],
-                "angle": 135
-              }
+              "color": "#FFFFFF"
             },
             "glow": {
               "color": "#4DA3FF",
@@ -406,14 +351,7 @@
             },
             "stroke": {
               "width": 1.5,
-              "gradient": {
-                "type": "gradient",
-                "colors": [
-                  "#7CC4FF",
-                  "#0483EE"
-                ],
-                "angle": 135
-              }
+              "color": "#7CC4FF"
             }
           },
           "buttonGhost": {
@@ -427,14 +365,7 @@
             },
             "stroke": {
               "width": 1,
-              "gradient": {
-                "type": "gradient",
-                "colors": [
-                  "#5A648A",
-                  "#2D3552"
-                ],
-                "angle": 135
-              }
+              "color": "#5A648A"
             }
           },
           "iconButton": {
@@ -448,14 +379,21 @@
             },
             "stroke": {
               "width": 1,
-              "gradient": {
-                "type": "gradient",
-                "colors": [
-                  "#5A648A",
-                  "#2D3552"
-                ],
-                "angle": 135
-              }
+              "color": "#5A648A"
+            }
+          },
+          "navActive": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#1E2747",
+                "#121830"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#8CC8FF"
             }
           },
           "card": {
@@ -480,16 +418,16 @@
       "logo": {
         "wordmark": {
           "size": [
-            244,
+            246,
             84
           ],
           "paths": [
             {
-              "d": "M 14 35 Q 114 -4 220 33 Q 114 7 14 35 Z",
+              "d": "M 14 35 Q 112 -4 214 31 Q 112 7 14 35 Z M 217 24 L 219.2 29.5 L 224.5 31.5 L 219.2 33.5 L 217 39 L 214.8 33.5 L 209.5 31.5 L 214.8 29.5 Z",
               "fill": "#38B6FF"
             },
             {
-              "d": "M 58 17 Q 124 0 196 24 Q 124 6 58 17 Z",
+              "d": "M 54 18 Q 120 0 192 23 Q 120 6 54 18 Z",
               "fill": "#BCE0FF"
             },
             {
@@ -509,7 +447,7 @@
               "fill": "textPrimary"
             },
             {
-              "d": "M 206 34 Q 209 34 211 36 L 210 49 L 223 48 Q 225 50 225 53 Q 225 56 223 58 L 210 57 L 211 70 Q 209 72 206 72 Q 203 72 201 70 L 202 57 L 189 58 Q 187 56 187 53 Q 187 50 189 48 L 202 49 L 201 36 Q 203 34 206 34 Z",
+              "d": "M 206 35 Q 209 35 211 37 L 210 49 L 222 48 Q 224 50 224 53 Q 224 56 222 58 L 210 57 L 211 69 Q 209 71 206 71 Q 203 71 201 69 L 202 57 L 190 58 Q 188 56 188 53 Q 188 50 190 48 L 202 49 L 201 37 Q 203 35 206 35 Z",
               "fill": "#38B6FF"
             }
           ]
@@ -521,19 +459,19 @@
           ],
           "paths": [
             {
-              "d": "M 6 24 Q 32 2 58 22 Q 32 9 6 24 Z",
+              "d": "M 6 23 Q 31 2 54 20 Q 31 8 6 23 Z M 55 15 L 56.5 18.8 L 60 20.2 L 56.5 21.6 L 55 25.4 L 53.5 21.6 L 50 20.2 L 53.5 18.8 Z",
               "fill": "#38B6FF"
             },
             {
-              "d": "M 18 13 Q 32 5 48 14 Q 32 8 18 13 Z",
+              "d": "M 16 13 Q 31 5 46 13 Q 31 8 16 13 Z",
               "fill": "#BCE0FF"
             },
             {
-              "d": "M 32 22 Q 35 22 36 24 L 35.5 34.5 L 46 34 Q 48 36 48 38 Q 48 40 46 42 L 35.5 41.5 L 36 52 Q 35 54 32 54 Q 29 54 28 52 L 28.5 41.5 L 18 42 Q 16 40 16 38 Q 16 36 18 34 L 28.5 34.5 L 28 24 Q 29 22 32 22 Z",
+              "d": "M 11 23 Q 14 20 19 21 L 18 37 L 29 27 Q 33 27 35 30 L 24 39 L 36 52 Q 34 55 30 54 L 18 42 L 18 54 H 11 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 32 32 L 33.6 36.4 L 38 38 L 33.6 39.6 L 32 44 L 30.4 39.6 L 26 38 L 30.4 36.4 Z",
+              "d": "M 46 29 Q 48.5 29 50 30.5 L 49.5 37.5 H 56.5 Q 58 39 58 41 Q 58 43 56.5 44.5 H 49.5 L 50 51.5 Q 48.5 53 46 53 Q 43.5 53 42 51.5 L 42.5 44.5 H 35.5 Q 34 43 34 41 Q 34 39 35.5 37.5 H 42.5 L 42 30.5 Q 43.5 29 46 29 Z",
               "fill": "#38B6FF"
             }
           ]
