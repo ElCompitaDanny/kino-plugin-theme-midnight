@@ -1,11 +1,11 @@
 {
   "id": "theme-midnight",
   "name": "Midnight",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Midnight: tema azul cobalto nocturno inspirado en Disney+ clásico con acentos en azul eléctrico (#0063E5), bordes blanco-hielo y logotipo kino+. No oficial. / Midnight: deep cobalt theme inspired by classic Disney+ with electric blue accents, ice-white rims and kino+ wordmark. Unofficial.",
+  "description": "Midnight: tema azul cobalto nocturno inspirado en Disney+ clásico con acentos en azul eléctrico (#0063E5), bordes blanco-hielo, foco refinado y logotipo kino+. No oficial. / Midnight: deep cobalt theme inspired by classic Disney+ with electric blue accents and kino+ wordmark. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -25,9 +25,9 @@
         "surface": "#131726",
         "surfaceHigh": "#23283D",
         "textPrimary": "#F9F9F9",
-        "textSecondary": "#CACACA",
-        "focus": "#1E2747",
-        "onFocus": "#F9F9F9",
+        "textSecondary": "#D4DCF0",
+        "focus": "#263361",
+        "onFocus": "#FFFFFF",
         "outline": "#484F6B",
         "railPanel": "#080B1A",
         "scrim": "#02040A",
@@ -68,7 +68,7 @@
       },
       "elevation": {
         "cardShadow": 0.5,
-        "dialogShadow": 0.65,
+        "dialogShadow": 0.7,
         "heroScrim": 0.86
       },
       "motion": {
@@ -79,7 +79,7 @@
       "player": {
         "buttonScale": 1.0,
         "playButtonScale": 1.12,
-        "seekBarScale": 1.0,
+        "seekBarScale": 1.12,
         "labelScale": 1.0,
         "buttonShape": "rounded"
       },
@@ -220,6 +220,11 @@
           "stroke": {
             "width": 1.5,
             "color": "#4D68A8"
+          },
+          "glow": {
+            "color": "#38B6FF",
+            "radius": 16,
+            "alpha": 0.22
           }
         },
         "progress": {
@@ -239,6 +244,8 @@
           "rail": "floating"
         },
         "shape": {
+          "cardRadius": 8,
+          "buttonRadius": 6,
           "heroRadius": 10,
           "railItemRadius": 8
         },
@@ -319,6 +326,11 @@
             "stroke": {
               "width": 1.5,
               "color": "#4D68A8"
+            },
+            "glow": {
+              "color": "#38B6FF",
+              "radius": 16,
+              "alpha": 0.22
             }
           },
           "cardFocus": {
@@ -394,6 +406,11 @@
             "stroke": {
               "width": 1.5,
               "color": "#8CC8FF"
+            },
+            "glow": {
+              "color": "#5AB2FF",
+              "radius": 12,
+              "alpha": 0.3
             }
           },
           "card": {
@@ -411,6 +428,17 @@
                 "#0063E5"
               ],
               "angle": 0
+            }
+          },
+          "cardFocus": {
+            "stroke": {
+              "width": 2.5,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#4DA3FF",
+              "radius": 16,
+              "alpha": 0.36
             }
           }
         }

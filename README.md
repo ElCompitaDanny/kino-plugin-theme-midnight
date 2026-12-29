@@ -1,38 +1,24 @@
-# Midnight — Tema para Kino TV (`v1.7.0`)
+# Midnight — Tema para Kino TV (`v1.8.0`)
 
-Tema visual azul cobalto nocturno inspirado en la interfaz clásica de **Disney+** diseñado para **Kino TV** en **Móvil** y **Android TV**.
+Tema visual azul cobalto nocturno inspirado en **Disney+** diseñado para **Kino TV** en **Móvil** y **Android TV**.
 
-> **Aviso:** Este tema es una creación independiente inspirada en la estética clásica de Disney+. No es un producto oficial ni está afiliado a The Walt Disney Company.
+> **Aviso:** Este tema es una creación independiente inspirada en la estética de Disney+. No es un producto oficial ni está afiliado a The Walt Disney Company.
 
 ---
 
-## Características principales
+## Novedades en `v1.8.0`
 
-- **Paleta Azul Cobalto Nocturno & Eléctrico:** Fondo degradado profundo (`#040714` → `#090F29` → `#131D4A`), tarjetas azul pizarra (`#131726` / `#23283D`) y acento azul eléctrico (`#0063E5`) con bordes blanco-hielo (`#BCE0FF` / `#8CC8FF`).
-- **Logotipo caligráfico `kino+` con doble arco estelar:** Doble arco parabólico en azul cielo (`#38B6FF`) y blanco hielo (`#BCE0FF`) con destello estelar de 4 puntas, tipografía caligráfica `kino` y signo `+` luminoso.
-- **Optimizado para Móvil y Android TV (`apiVersion: 26`):** Contornos sólidos válidos en todas las superficies (`surfaces`, `tv.surfaces` y `phone.surfaces`), riel flotante azul abisal y foco blanco con halo azul (`#4DA3FF`).
-- **Personalización segura (`adjustable`):** Incluye variantes de acento azul de alto contraste (`#0063E5`, `#0052CC`, `#026AA7`, `#1967D2`), ajuste de radio de tarjetas, escala tipográfica y fondo.
+- **Mayor legibilidad en textos secundarios:** `textSecondary` actualizado a `#D4DCF0` sobre `#040714`.
+- **Contraste de foco corregido:** `focus` ajustado a `#263361` con `onFocus` en `#FFFFFF` para mantener lectura nítida al navegar con control remoto.
+- **Paridad TV / Móvil:** Se alineó `tv.shape` con `shape`, se añadió `seekBarScale: 1.12`, se incorporó resplandor sutil en `hero` (`TV` y base) y `navActive` en `phone`.
 
 ---
 
 ## Instalación en Kino TV
 
 1. Abre **Kino TV** en tu teléfono o Android TV.
-2. Ve a **Plugins** → **Instalar desde URL / GitHub** (o pega el enlace del manifiesto).
-3. Introduce la URL del repositorio o del archivo `kino-plugin.json`:
-   ```text
-   https://raw.githubusercontent.com/ElCompitaDanny/kino-theme-midnight/main/kino-plugin.json
-   ```
-4. Activa **Midnight** dentro de **Ajustes → Apariencia / Temas**.
-
----
-
-## Archivos del repositorio
-
-- `kino-plugin.json` — Manifiesto completo del tema (`apiVersion: 26`).
-- `plugin.js` — Punto de entrada del plugin.
-- `icon.png` — Ícono del tema en `256×256 px`.
-- `README.md` — Documentación e instrucciones de instalación.
+2. Ve a **Ajustes** → **Plugins** e instala o actualiza desde tu repositorio de GitHub (`topic: kino-plugin`).
+3. Selecciona **Midnight** en la sección de temas.
 
 ---
 
